@@ -11,5 +11,7 @@ Windows以外のOSの場合、[Wine](https://www.winehq.org/)が必要になり�
 3. 拡張子hspファイルを作成して保存して、エディタ上にある「Run HSP program」ボタンをクリックして実行されれば完了です。
 
 本格的にVSCodeでHSPプログラミングする場合、gitやeditorconfig拡張機能も併せて導入してみてください。
+
 gitを導入すれば、バージョン管理がVSCodeからできるようになります。
+
 editorconfigは、ファイルのコードページをプロジェクトごとに設定することができます。Shift_JISで書かれたhspファイルが、安定して読み書きできるようになります。
