@@ -5,4 +5,4 @@ Welcome to the vscode-language-hsp3 wiki!
 - Guide
   - [Setup](Setup)
   - ~~[Config]()~~
-  - ~~[editorconfig setting]()~~
+  - [.editorconfig file](.editorconfig-file)
