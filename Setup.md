@@ -1,6 +1,6 @@
 vscode-language-hsp3拡張機能単体では、デバッグ実行ができません。
 
-エディタからhspファイルを簡単にデバッグ実行するには、hspcなどの外部ツールを設定します。
+エディタからhspファイルを簡単にデバッグ実行するには、[Cmptage](https://github.com/skymonsters-Ks/Cmptage)などの外部ツールを設定します。
 
 Windows以外のOSの場合、[Wine](https://www.winehq.org/)が必要になります。hspcがWineをサポートしていないことに留意してください。
 
