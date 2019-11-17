@@ -4,7 +4,7 @@ vscode-language-hsp3拡張機能単体では、デバッグ実行ができませ
 
 Windows以外のOSの場合、[Wine](https://www.winehq.org/)が必要になります。hspcがWineをサポートしていないことに留意してください。
 
-ここでは、既定指定ツール [hspc](https://dev.onionsoft.net/seed/info.ax?id=1392) で設定していきます。
+ここでは、既定の外部ツール [hspc](https://dev.onionsoft.net/seed/info.ax?id=1392) で設定していきます。
 
 1. hspcをreadme.pdfに従って既存のHSPへ導入します。**runtimeフォルダにhsprtファイルをコピーするのを忘れないでください。**
 2. vscode-language-hsp3の設定に、hspc.exeの絶対パスを設定してください。新しいexecutorを使用する場合も同様に設定してください。
