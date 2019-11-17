@@ -7,7 +7,7 @@ Windows以外のOSの場合、[Wine](https://www.winehq.org/)が必要になり�
 ここでは、既定の外部ツール [hspc](https://dev.onionsoft.net/seed/info.ax?id=1392) で設定していきます。
 
 1. hspcをreadme.pdfに従って既存のHSPへ導入します。**runtimeフォルダにhsprtファイルをコピーするのを忘れないでください。**
-2. vscode-language-hsp3の設定に、hspc.exeの絶対パスを設定してください。新しいexecutorを使用する場合も同様に設定してください。
+2. hspc.exeのファイルパスを拡張機能に設定します。VSCodeの設定から`language-hsp3.compiler`を検索して、hspc.exeファイルの**絶対パス**で設定してください。
 3. 拡張子hspファイルを作成して保存して、エディタ上にある「Run HSP program」ボタンをクリックして実行されれば完了です。
 
 本格的にVSCodeでHSPプログラミングする場合、gitやeditorconfig拡張機能も併せて導入してみてください。
